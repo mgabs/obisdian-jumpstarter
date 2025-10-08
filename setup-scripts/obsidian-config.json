@@ -1,0 +1,165 @@
+{
+  "appearance": {
+    "accentColor": "blue",
+    "baseFontSize": 16,
+    "fontFamily": "Inter",
+    "interfaceFontFamily": "Inter",
+    "textFontFamily": "Inter",
+    "monospaceFontFamily": "JetBrains Mono"
+  },
+  "corePlugins": {
+    "dailyNotes": {
+      "enabled": true,
+      "format": "YYYY-MM-DD",
+      "folder": "01-Daily/",
+      "template": "templates/Daily Note Template.md"
+    },
+    "graph": {
+      "enabled": true,
+      "showAttachments": true,
+      "showOrphans": true,
+      "showArrows": true,
+      "linkOpacity": 0.5,
+      "nodeSize": 1.0
+    },
+    "outgoingLinks": {
+      "enabled": true,
+      "showUnlinkedMentions": true,
+      "showFileLinks": true,
+      "showHeadingLinks": true
+    },
+    "backlinks": {
+      "enabled": true,
+      "showUnlinkedMentions": true,
+      "showFileLinks": true,
+      "showHeadingLinks": true
+    },
+    "tagPane": {
+      "enabled": true,
+      "showTagCounts": true,
+      "showNestedTags": true,
+      "sortByFrequency": true
+    }
+  },
+  "communityPlugins": {
+    "dataview": {
+      "enabled": true,
+      "enableJavaScript": true,
+      "enableInlineQueries": true,
+      "enableInlineJavaScript": true
+    },
+    "templater": {
+      "enabled": true,
+      "enableSystemCommands": true,
+      "enableUserSystemCommands": true,
+      "enableJavaScript": true,
+      "templateFolder": "templates/"
+    },
+    "tasks": {
+      "enabled": true,
+      "enableTaskCompletion": true,
+      "enableTaskCreation": true,
+      "enableTaskEditing": true,
+      "taskFormat": "- [ ]"
+    },
+    "calendar": {
+      "enabled": true,
+      "calendarRoot": "01-Daily/",
+      "dateFormat": "YYYY-MM-DD",
+      "showWeekNumbers": true,
+      "showActivityIndicators": true
+    },
+    "periodicNotes": {
+      "enabled": true,
+      "weeklyNotes": "02-Weekly/",
+      "monthlyNotes": "03-Monthly/",
+      "yearlyNotes": "04-Yearly/",
+      "dateFormat": "YYYY-MM-DD"
+    },
+    "quickAdd": {
+      "enabled": true,
+      "defaultFolder": "00-Inbox/",
+      "enableTemplateSelection": true,
+      "showTemplatePreview": true,
+      "hotkey": "Ctrl+Shift+A"
+    },
+    "kanban": {
+      "enabled": true,
+      "defaultFolder": "05-Kanban/",
+      "enableDragAndDrop": true,
+      "enableTaskCreation": true,
+      "enableTaskEditing": true
+    },
+    "excalidraw": {
+      "enabled": true,
+      "defaultFolder": "10-Attachments/",
+      "enableAutoSave": true,
+      "enableCollaborativeEditing": true,
+      "enableExcalidrawAutoSave": true
+    },
+    "dataviewAutocomplete": {
+      "enabled": true,
+      "enableFieldAutocomplete": true,
+      "enableFunctionAutocomplete": true,
+      "enableTableAutocomplete": true,
+      "enableJavaScriptAutocomplete": true
+    },
+    "git": {
+      "enabled": true,
+      "enableAutoSave": true,
+      "commitInterval": 5,
+      "enablePullOnStartup": true,
+      "enablePushOnStartup": true
+    },
+    "outliner": {
+      "enabled": true,
+      "enableDragAndDrop": true,
+      "enableKeyboardShortcuts": true,
+      "enableFolding": true,
+      "enableNumbering": true
+    },
+    "omnisearch": {
+      "enabled": true,
+      "enableFuzzySearch": true,
+      "enableInFileSearch": true,
+      "indexPDFs": true,
+      "indexImages": true,
+      "hotkey": "Ctrl+Shift+O"
+    }
+  },
+  "hotkeys": {
+    "commandPalette": "Ctrl+P",
+    "graphView": "Ctrl+G",
+    "outgoingLinks": "Ctrl+Shift+O",
+    "backlinks": "Ctrl+Shift+B",
+    "tagPane": "Ctrl+Shift+T",
+    "quickAdd": "Ctrl+Shift+A",
+    "omnisearch": "Ctrl+Shift+O"
+  },
+  "folders": {
+    "inbox": "00-Inbox/",
+    "daily": "01-Daily/",
+    "weekly": "02-Weekly/",
+    "monthly": "03-Monthly/",
+    "yearly": "04-Yearly/",
+    "projects": "04-Projects/",
+    "people": "05-People/",
+    "meetings": "06-Meetings/",
+    "knowledge": "07-Knowledge/",
+    "study": "08-Study/",
+    "attachments": "10-Attachments/",
+    "templates": "templates/",
+    "archive": "12-Archive/"
+  },
+  "templates": {
+    "dailyNote": "templates/Daily Note Template.md",
+    "quickAdd": "templates/Quick Add Template.md",
+    "quickTask": "templates/Quick Task Template.md",
+    "quickEvent": "templates/Quick Event Template.md",
+    "quickIdea": "templates/Quick Idea Template.md",
+    "project": "templates/Project Template.md",
+    "meeting": "templates/Meeting Template.md",
+    "person": "templates/Person Template.md",
+    "knowledge": "templates/Knowledge Template.md"
+  }
+}

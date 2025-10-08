@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" modified="2024-01-01T00:00:00.000Z" agent="5.0" etag="template123" version="22.1.16" type="device">
+  <diagram name="Meeting Template" id="meeting-template">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Meeting Header -->
+        <mxCell id="header" value="Meeting Name&#xa;Date" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Meeting Details -->
+        <mxCell id="meeting-details" value="Meeting Details&#xa;• Date: [DATE]&#xa;• Time: [TIME]&#xa;• Location: [LOCATION]&#xa;• Duration: [DURATION]&#xa;• Organizer: [ORGANIZER]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="120" width="180" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Attendees -->
+        <mxCell id="attendees" value="Attendees&#xa;• [ATTENDEE 1]&#xa;• [ATTENDEE 2]&#xa;• [ATTENDEE 3]&#xa;&#xa;Absent:&#xa;• [ABSENT 1]&#xa;• [ABSENT 2]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="280" y="120" width="200" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Agenda Items -->
+        <mxCell id="agenda" value="Agenda Items&#xa;1. [AGENDA ITEM 1]&#xa;2. [AGENDA ITEM 2]&#xa;3. [AGENDA ITEM 3]&#xa;4. [AGENDA ITEM 4]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="530" y="120" width="250" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Discussion Topics -->
+        <mxCell id="discussion" value="Discussion Topics&#xa;&#xa;• [TOPIC 1]&#xa;• [TOPIC 2]&#xa;• [TOPIC 3]&#xa;• [TOPIC 4]&#xa;• [TOPIC 5]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="50" y="300" width="200" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Decisions Made -->
+        <mxCell id="decisions" value="Decisions Made&#xa;&#xa;• [DECISION 1]&#xa;• [DECISION 2]&#xa;• [DECISION 3]&#xa;• [DECISION 4]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="200" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Action Items -->
+        <mxCell id="action-items" value="Action Items&#xa;&#xa;• [ACTION 1] - [ASSIGNEE] - Due: [DATE]&#xa;• [ACTION 2] - [ASSIGNEE] - Due: [DATE]&#xa;• [ACTION 3] - [ASSIGNEE] - Due: [DATE]&#xa;• [ACTION 4] - [ASSIGNEE] - Due: [DATE]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="550" y="300" width="250" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Next Meeting -->
+        <mxCell id="next-meeting" value="Next Meeting&#xa;&#xa;• Date: [DATE]&#xa;• Time: [TIME]&#xa;• Location: [LOCATION]&#xa;• Agenda: [AGENDA ITEMS]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="50" y="480" width="200" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Links Section -->
+        <mxCell id="links" value="Related Links&#xa;&#xa;📄 Meeting Notes: [[MEETING-NOTES]]&#xa;📄 Project: [[PROJECT-NAME]]&#xa;👤 People: [[PERSON-1]], [[PERSON-2]]&#xa;📅 Daily Note: [[DAILY-NOTE]]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="300" y="480" width="250" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Meeting Status -->
+        <mxCell id="status" value="Meeting Status: [STATUS]&#xa;Follow-up Required: [YES/NO]&#xa;Next Review: [DATE]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="480" width="200" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Flow Arrows -->
+        <mxCell id="arrow1" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="meeting-details" target="discussion">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="250" as="sourcePoint" />
+            <mxPoint x="150" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="arrow2" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="attendees" target="decisions">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="270" as="sourcePoint" />
+            <mxPoint x="400" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="arrow3" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="agenda" target="action-items">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="655" y="250" as="sourcePoint" />
+            <mxPoint x="675" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="arrow4" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="discussion" target="next-meeting">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="450" as="sourcePoint" />
+            <mxPoint x="150" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="arrow5" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="decisions" target="links">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="450" as="sourcePoint" />
+            <mxPoint x="425" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="arrow6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="action-items" target="status">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="675" y="450" as="sourcePoint" />
+            <mxPoint x="700" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Legend:&#xa;🔴 High Priority&#xa;🟡 Medium Priority&#xa;🟢 Low Priority&#xa;📅 Due Date&#xa;👤 Person&#xa;📄 Document" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#666666;fontSize=10;align=left;" vertex="1" parent="1">
+          <mxGeometry x="50" y="650" width="150" height="100" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,128 @@
+{
+	"nodes": [
+		{
+			"id": "training-goals",
+			"type": "text",
+			"x": 0,
+			"y": 0,
+			"width": 400,
+			"height": 200,
+			"color": "1",
+			"text": "# Spider-Man Training Canvas\n\n## Training Goals\n- **Primary Goal**: Master advanced web-slinging techniques\n- **Secondary Goals**:\n  - Improve accuracy and speed\n  - Learn emergency techniques\n  - Develop muscle memory\n  - Enhance safety protocols"
+		},
+		{
+			"id": "skill-assessment",
+			"type": "text",
+			"x": -600,
+			"y": 0,
+			"width": 350,
+			"height": 300,
+			"color": "2",
+			"text": "# Skill Assessment\n\n## Current Skills (1-10 scale)\n- **Basic Swinging**: 8/10\n- **Accuracy**: 7/10\n- **Speed**: 6/10\n- **Emergency Techniques**: 4/10\n- **Safety Awareness**: 9/10\n\n## Target Skills\n- **Basic Swinging**: 10/10\n- **Accuracy**: 10/10\n- **Speed**: 9/10\n- **Emergency Techniques**: 8/10\n- **Safety Awareness**: 10/10"
+		},
+		{
+			"id": "training-modules",
+			"type": "text",
+			"x": -200,
+			"y": 400,
+			"width": 500,
+			"height": 400,
+			"color": "3",
+			"text": "# Training Modules\n\n## Module 1: Physics and Theory (Week 1-2)\n- Web fluid properties\n- Trajectory calculations\n- Environmental factors\n- Safety protocols\n\n## Module 2: Basic Techniques (Week 3-4)\n- Standard swinging\n- Speed building\n- Direction changes\n- Landing techniques\n\n## Module 3: Advanced Techniques (Week 5-8)\n- Spiral swinging\n- Multi-web anchoring\n- Complex maneuvers\n- Weather adaptations\n\n## Module 4: Emergency Techniques (Week 9-12)\n- Rapid deployment\n- Emergency stops\n- Self-rescue\n- Civilian rescue"
+		},
+		{
+			"id": "practice-schedule",
+			"type": "text",
+			"x": 500,
+			"y": 0,
+			"width": 350,
+			"height": 300,
+			"color": "4",
+			"text": "# Practice Schedule\n\n## Weekly Schedule\n- **Monday**: Theory and physics (2 hours)\n- **Tuesday**: Basic technique practice (3 hours)\n- **Wednesday**: Advanced technique practice (3 hours)\n- **Thursday**: Emergency technique practice (2 hours)\n- **Friday**: Review and assessment (1 hour)\n- **Weekend**: Free practice and exploration"
+		},
+		{
+			"id": "progress-tracking",
+			"type": "text",
+			"x": 0,
+			"y": 900,
+			"width": 600,
+			"height": 250,
+			"color": "5",
+			"text": "# Progress Tracking\n\n## Completed Modules\n- ✅ Module 1: Physics and Theory\n- ✅ Module 2: Basic Techniques\n- 🟡 Module 3: Advanced Techniques (In Progress)\n- ⏳ Module 4: Emergency Techniques (Not Started)\n\n## Upcoming Assessments\n- Week 6: Mid-term practical exam\n- Week 12: Final comprehensive exam\n\n## Performance Metrics\n- Average swing speed: 45 mph\n- Accuracy rate: 85%\n- Emergency response time: 3.2 seconds"
+		},
+		{
+			"id": "study-notes",
+			"type": "file",
+			"file": "Advanced Web-Slinging Techniques - Study.md",
+			"x": -800,
+			"y": 500,
+			"width": 300,
+			"height": 200
+		},
+		{
+			"id": "instructor-notes",
+			"type": "file",
+			"file": "Tony Stark.md",
+			"x": 900,
+			"y": 500,
+			"width": 300,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "edge-1",
+			"fromNode": "training-goals",
+			"fromSide": "left",
+			"toNode": "skill-assessment",
+			"toSide": "right",
+			"color": "2",
+			"label": "Current vs Target"
+		},
+		{
+			"id": "edge-2",
+			"fromNode": "training-goals",
+			"fromSide": "right",
+			"toNode": "practice-schedule",
+			"toSide": "left",
+			"color": "4",
+			"label": "Schedule Planning"
+		},
+		{
+			"id": "edge-3",
+			"fromNode": "training-goals",
+			"fromSide": "bottom",
+			"toNode": "training-modules",
+			"toSide": "top",
+			"color": "3",
+			"label": "Module Structure"
+		},
+		{
+			"id": "edge-4",
+			"fromNode": "training-modules",
+			"fromSide": "bottom",
+			"toNode": "progress-tracking",
+			"toSide": "top",
+			"color": "5",
+			"label": "Progress Monitoring"
+		},
+		{
+			"id": "edge-5",
+			"fromNode": "skill-assessment",
+			"fromSide": "bottom",
+			"toNode": "study-notes",
+			"toSide": "top",
+			"color": "1",
+			"label": "Study Materials"
+		},
+		{
+			"id": "edge-6",
+			"fromNode": "practice-schedule",
+			"fromSide": "bottom",
+			"toNode": "instructor-notes",
+			"toSide": "top",
+			"color": "1",
+			"label": "Instructor"
+		}
+	]
+}

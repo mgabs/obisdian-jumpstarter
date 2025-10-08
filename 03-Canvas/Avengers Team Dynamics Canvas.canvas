@@ -1,0 +1,128 @@
+{
+	"nodes": [
+		{
+			"id": "team-mission",
+			"type": "text",
+			"x": 0,
+			"y": 0,
+			"width": 500,
+			"height": 200,
+			"color": "1",
+			"text": "# Avengers Team Dynamics Canvas\n\n## Team Mission\n- **Primary Mission**: Global threat response and protection\n- **Core Values**:\n  - Unity in diversity\n  - Protection of innocent lives\n  - Justice and peace\n  - Continuous improvement\n- **Team Motto**: \"Avengers Assemble!\""
+		},
+		{
+			"id": "team-members",
+			"type": "text",
+			"x": -700,
+			"y": 0,
+			"width": 400,
+			"height": 500,
+			"color": "2",
+			"text": "# Team Members\n\n## Iron Man (Tony Stark)\n- **Role**: Tech Lead and Strategist\n- **Strengths**: Technology, strategy, leadership\n- **Weaknesses**: Arrogance, trust issues\n- **Status**: Active\n- **Location**: Avengers Tower\n\n## Hulk (Bruce Banner)\n- **Role**: Science Advisor and Heavy Hitter\n- **Strengths**: Intelligence, strength, calm under pressure\n- **Weaknesses**: Anger management, transformation control\n- **Status**: Active\n- **Location**: Avengers Tower\n\n## Spider-Man (Peter Parker)\n- **Role**: Field Agent and Reconnaissance\n- **Strengths**: Agility, intelligence, street-level knowledge\n- **Weaknesses**: Inexperience, dual identity stress\n- **Status**: Active\n- **Location**: Queens, NY"
+		},
+		{
+			"id": "team-dynamics",
+			"type": "text",
+			"x": -200,
+			"y": 300,
+			"width": 500,
+			"height": 300,
+			"color": "3",
+			"text": "# Team Dynamics\n\n## Communication Style\n- Formal meetings for strategy\n- Informal check-ins for support\n- Emergency protocols for crisis\n\n## Decision Making\n- Collaborative approach\n- Tony as final authority\n- Input from all members\n\n## Conflict Resolution\n- Open discussion\n- Mediation when needed\n- Focus on mission success"
+		},
+		{
+			"id": "team-strengths",
+			"type": "text",
+			"x": 400,
+			"y": 0,
+			"width": 350,
+			"height": 300,
+			"color": "4",
+			"text": "# Team Strengths\n\n## Collective Capabilities\n- **Technical Expertise**: Tony's advanced technology\n- **Scientific Knowledge**: Bruce's research capabilities\n- **Street-Level Intelligence**: Peter's local connections\n- **Diverse Perspectives**: Different backgrounds and experiences\n- **Complementary Skills**: Each member fills unique role"
+		},
+		{
+			"id": "team-challenges",
+			"type": "text",
+			"x": 0,
+			"y": 700,
+			"width": 600,
+			"height": 250,
+			"color": "5",
+			"text": "# Team Challenges\n\n## Current Challenges\n- New supervillain alliance threat\n- Resource allocation and budget\n- Public perception and trust\n- Balancing personal and professional lives\n\n## Past Challenges Overcome\n- Initial team formation and trust building\n- Alien invasion defense\n- Internal conflicts and resolution\n- Public relations and image management"
+		},
+		{
+			"id": "project-link",
+			"type": "file",
+			"file": "Avengers Initiative - Active.md",
+			"x": -900,
+			"y": 600,
+			"width": 300,
+			"height": 200
+		},
+		{
+			"id": "meeting-notes",
+			"type": "file",
+			"file": "2021-01-01 - Avengers Strategy Meeting.md",
+			"x": 800,
+			"y": 600,
+			"width": 300,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "edge-1",
+			"fromNode": "team-mission",
+			"fromSide": "left",
+			"toNode": "team-members",
+			"toSide": "right",
+			"color": "2",
+			"label": "Team Composition"
+		},
+		{
+			"id": "edge-2",
+			"fromNode": "team-mission",
+			"fromSide": "right",
+			"toNode": "team-strengths",
+			"toSide": "left",
+			"color": "4",
+			"label": "Collective Power"
+		},
+		{
+			"id": "edge-3",
+			"fromNode": "team-mission",
+			"fromSide": "bottom",
+			"toNode": "team-dynamics",
+			"toSide": "top",
+			"color": "3",
+			"label": "Team Processes"
+		},
+		{
+			"id": "edge-4",
+			"fromNode": "team-dynamics",
+			"fromSide": "bottom",
+			"toNode": "team-challenges",
+			"toSide": "top",
+			"color": "5",
+			"label": "Current Issues"
+		},
+		{
+			"id": "edge-5",
+			"fromNode": "team-members",
+			"fromSide": "bottom",
+			"toNode": "project-link",
+			"toSide": "top",
+			"color": "1",
+			"label": "Project Link"
+		},
+		{
+			"id": "edge-6",
+			"fromNode": "team-strengths",
+			"fromSide": "bottom",
+			"toNode": "meeting-notes",
+			"toSide": "top",
+			"color": "1",
+			"label": "Meeting Notes"
+		}
+	]
+}

@@ -1,0 +1,128 @@
+{
+	"nodes": [
+		{
+			"id": "mission-overview",
+			"type": "text",
+			"x": 0,
+			"y": 0,
+			"width": 400,
+			"height": 200,
+			"color": "1",
+			"text": "# Avengers Mission Canvas\n\n## Mission Overview\n- **Mission Name**: Supervillain Alliance Threat Assessment\n- **Date**: 2021-01-01\n- **Status**: Active Planning\n- **Priority**: 🔴 High\n\n## Mission Brief\n- **Objective**: Assess and neutralize threat from Dr. Octopus, Green Goblin, and Vulture alliance\n- **Timeline**: 30 days maximum\n- **Resources**: Full Avengers team, SHIELD support"
+		},
+		{
+			"id": "threat-analysis",
+			"type": "text",
+			"x": -600,
+			"y": 0,
+			"width": 350,
+			"height": 400,
+			"color": "2",
+			"text": "# Threat Analysis\n\n## Dr. Octopus\n- **Strengths**: Advanced robotics, strategic thinking\n- **Weaknesses**: Overconfidence, predictable patterns\n- **Threat Level**: High\n- **Last Known Location**: Abandoned warehouse district\n\n## Green Goblin\n- **Strengths**: Advanced weaponry, psychological warfare\n- **Weaknesses**: Unstable personality, predictable rage\n- **Threat Level**: High\n- **Last Known Location**: Oscorp building\n\n## Vulture\n- **Strengths**: Flight capability, stealth\n- **Weaknesses**: Limited ground combat, predictable flight patterns\n- **Threat Level**: Medium\n- **Last Known Location**: Unknown"
+		},
+		{
+			"id": "mission-planning",
+			"type": "text",
+			"x": -200,
+			"y": 300,
+			"width": 400,
+			"height": 300,
+			"color": "3",
+			"text": "# Mission Planning\n\n## Phase 1: Intelligence Gathering (Days 1-7)\n- Surveillance setup\n- Informant network activation\n- Technology deployment\n\n## Phase 2: Analysis & Planning (Days 8-14)\n- Threat assessment completion\n- Strategy development\n- Team coordination\n\n## Phase 3: Execution (Days 15-30)\n- Coordinated takedown\n- Evidence collection\n- Public safety assurance"
+		},
+		{
+			"id": "team-assignments",
+			"type": "text",
+			"x": 500,
+			"y": 0,
+			"width": 350,
+			"height": 400,
+			"color": "4",
+			"text": "# Team Assignments\n\n## Iron Man (Tony Stark)\n- **Role**: Tech support and aerial combat\n- **Responsibilities**: Surveillance tech, air support\n- **Status**: Ready\n\n## Hulk (Bruce Banner)\n- **Role**: Ground combat and intimidation\n- **Responsibilities**: Heavy lifting, crowd control\n- **Status**: Ready\n\n## Spider-Man (Peter Parker)\n- **Role**: Reconnaissance and agility\n- **Responsibilities**: Intel gathering, stealth operations\n- **Status**: Ready"
+		},
+		{
+			"id": "resources-timeline",
+			"type": "text",
+			"x": 0,
+			"y": 700,
+			"width": 600,
+			"height": 200,
+			"color": "5",
+			"text": "# Resources & Timeline\n\n## Equipment Needed\n- Advanced surveillance drones\n- Communication devices\n- Protective gear\n- Evidence collection tools\n\n## Timeline\n- **Week 1**: Intelligence gathering\n- **Week 2**: Analysis and planning\n- **Week 3**: Preparation and training\n- **Week 4**: Execution and cleanup"
+		},
+		{
+			"id": "mission-notes",
+			"type": "file",
+			"file": "2021-01-01 - Avengers Strategy Meeting.md",
+			"x": -800,
+			"y": 500,
+			"width": 300,
+			"height": 200
+		},
+		{
+			"id": "project-link",
+			"type": "file",
+			"file": "Avengers Initiative - Active.md",
+			"x": 900,
+			"y": 500,
+			"width": 300,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "edge-1",
+			"fromNode": "mission-overview",
+			"fromSide": "left",
+			"toNode": "threat-analysis",
+			"toSide": "right",
+			"color": "2",
+			"label": "Threat Assessment"
+		},
+		{
+			"id": "edge-2",
+			"fromNode": "mission-overview",
+			"fromSide": "right",
+			"toNode": "team-assignments",
+			"toSide": "left",
+			"color": "4",
+			"label": "Team Coordination"
+		},
+		{
+			"id": "edge-3",
+			"fromNode": "mission-overview",
+			"fromSide": "bottom",
+			"toNode": "mission-planning",
+			"toSide": "top",
+			"color": "3",
+			"label": "Execution Plan"
+		},
+		{
+			"id": "edge-4",
+			"fromNode": "mission-planning",
+			"fromSide": "bottom",
+			"toNode": "resources-timeline",
+			"toSide": "top",
+			"color": "5",
+			"label": "Resource Planning"
+		},
+		{
+			"id": "edge-5",
+			"fromNode": "threat-analysis",
+			"fromSide": "bottom",
+			"toNode": "mission-notes",
+			"toSide": "top",
+			"color": "1",
+			"label": "Meeting Notes"
+		},
+		{
+			"id": "edge-6",
+			"fromNode": "team-assignments",
+			"fromSide": "bottom",
+			"toNode": "project-link",
+			"toSide": "top",
+			"color": "1",
+			"label": "Project Link"
+		}
+	]
+}
