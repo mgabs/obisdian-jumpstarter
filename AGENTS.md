@@ -38,7 +38,7 @@ Obsidian vault. Personal knowledge/task system. Read this before creating, movin
 ## Dashboards (Dataview-driven, don't hand-edit results)
 
 - `05-Systems/Tasks/Global Dashboard.md` — overdue/high, next 7 days, per-project, inbox. Any task with `due::` anywhere outside `20-Archive` shows up here.
-- `05-Systems/Tasks/System Tasks.md` — maintenance tasks for the vault itself.
+- `05-Systems/Tasks/LifeOS.md` — maintenance tasks for the system itself.
 - `05-Systems/Tasks/Q<quarter><year>.md` — quarterly plan for the current role/focus.
 - `05-Systems/Calendar/📅 Calendar Dashboard.md` — events.
 - Daily note embeds inbox tasks + project milestones due within 14 days.
