@@ -215,7 +215,7 @@ TABLE
   status as "Status",
   priority as "Priority",
   due as "Due Date"
-FROM "03-Projects"
+FROM "02-Projects"
 WHERE status = "Active"
 SORT priority DESC
 ```

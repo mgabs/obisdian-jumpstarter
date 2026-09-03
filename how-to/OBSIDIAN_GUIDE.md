@@ -65,17 +65,17 @@ Create these 11 folders in your vault root directory:
 ```
 📁 00-Inbox/              # Quick capture area
 📁 01-Daily/              # Daily notes
-📁 02-Journals/           # Personal journals
-📁 03-Projects/           # Active projects
-📁 04-People/             # People profiles
-📁 05-Meetings/           # Meeting notes
-📁 06-Knowledge/          # Knowledge base
-📁 07-Study/              # Study materials
-📁 08-Archive/            # Completed items
+📁 01-Daily/           # Personal journals
+📁 02-Projects/           # Active projects
+📁 05-Systems/People/             # People profiles
+📁 02-Projects/Meetings/           # Meeting notes
+📁 04-Knowledge/          # Knowledge base
+📁 04-Knowledge/              # Study materials
+📁 20-Archive/            # Completed items
 📁 09-Templates/          # Note templates
-📁 10-Attachments/        # Images, PDFs, etc.
-📁 11-Databases/          # Structured data
-📁 12-Canvas/             # Visual workspaces and canvases
+📁 04-Knowledge/attachments/        # Images, PDFs, etc.
+📁 05-Systems/Tasks/          # Structured data
+📁 03-Canvas/             # Visual workspaces and canvases
 ```
 
 **Why this structure?**
@@ -301,9 +301,9 @@ These are built-in plugins that provide the foundation for your productivity sys
 
 1. Go to Settings → Community plugins → Periodic Notes
 2. Configure settings:
-   - **Weekly notes**: Enable, format `YYYY-[W]WW`, folder `02-Journals/`
-   - **Monthly notes**: Enable, format `YYYY-MM`, folder `02-Journals/`
-   - **Yearly notes**: Enable, format `YYYY`, folder `02-Journals/`
+   - **Weekly notes**: Enable, format `YYYY-[W]WW`, folder `01-Daily/`
+   - **Monthly notes**: Enable, format `YYYY-MM`, folder `01-Daily/`
+   - **Yearly notes**: Enable, format `YYYY`, folder `01-Daily/`
 
 #### 6. Quick Add
 
@@ -345,7 +345,7 @@ These are built-in plugins that provide the foundation for your productivity sys
 
 1. Go to Settings → Community plugins → Kanban
 2. Configure settings:
-   - **Default board location**: `03-Projects/`
+   - **Default board location**: `02-Projects/`
    - **Default board template**: `Kanban Template`
    - **Enable drag and drop**: ON
 
@@ -367,7 +367,7 @@ These are built-in plugins that provide the foundation for your productivity sys
 
 1. Go to Settings → Community plugins → Excalidraw
 2. Configure settings:
-   - **Default folder**: `09-Attachments/`
+   - **Default folder**: `04-Knowledge/attachments/`
    - **Enable auto-save**: ON
    - **Enable collaborative editing**: ON
 
@@ -500,7 +500,7 @@ These are built-in plugins that provide the foundation for your productivity sys
 
 1. Go to Settings → Community plugins → Database Folder
 2. Configure settings:
-   - **Default folder**: `11-Databases/`
+   - **Default folder**: `05-Systems/Tasks/`
    - **Enable table views**: ON
    - **Enable filtering**: ON
 
@@ -520,12 +520,11 @@ These are built-in plugins that provide the foundation for your productivity sys
 
 **Template Elements**:
 
-- Date and weather
-- Yesterday's carryover tasks
-- Today's priorities
-- Meeting schedule
-- Notes section
-- End-of-day reflection
+- Inbox for pending items
+- Today's Priorities
+- Journal section for events and activities
+- Notes & Reflection section
+- Tags
 
 ### 2. Journals
 
@@ -723,39 +722,7 @@ SORT due ASC
 
 ### Templater Scripts
 
-#### Daily Note with Tasks
-
-````javascript
-<%*
-const today = tp.date.now("YYYY-MM-DD");
-const yesterday = tp.date.now("YYYY-MM-DD", -1);
-%>
-# <% today %>
-
-## Yesterday's Carryover
-```dataview
-TASK
-FROM "01-Daily/<% yesterday %>"
-WHERE !completed
-````
-
-## Today's Priorities
-
-- [ ]
-- [ ]
-- [ ]
-
-## Notes
-
--
-
-## End of Day Reflection
-
-- What went well?
-- What could be improved?
-- Tomorrow's focus:
-
-```
+Templater scripts can be used to automate the creation of notes with dynamic content. For example, you could create a script to prompt for a meeting title and automatically create a new meeting note with the correct name and template.
 
 ### Task Management Workflow
 1. **Capture**: Use Quick Add for rapid task entry
@@ -775,12 +742,12 @@ After completing this setup:
 
 ## 📚 Additional Resources
 
-- **[VAULT_STRUCTURE.md](./VAULT_STRUCTURE.md)** - Detailed folder organization
-- **[PLUGIN_SETUP.md](./PLUGIN_SETUP.md)** - Complete plugin configuration
-- **[TASK_AUTOMATION_GUIDE.md](./TASK_AUTOMATION_GUIDE.md)** - Advanced task management
-- **[WORKFLOWS.md](./WORKFLOWS.md)** - Detailed workflow routines
-- **[EXAMPLE_TASK_USAGE.md](./EXAMPLE_TASK_USAGE.md)** - Practical examples
-- **[CALENDAR_VIEW.md](./CALENDAR_VIEW.md)** - Calendar view and events dashboard
+- **[VAULT_STRUCTURE.md](VAULT_STRUCTURE.md)** - Detailed folder organization
+- **[PLUGIN_SETUP.md](PLUGIN_SETUP.md)** - Complete plugin configuration
+- **[TASK_AUTOMATION_GUIDE.md](TASK_AUTOMATION_GUIDE.md)** - Advanced task management
+- **[WORKFLOWS.md](WORKFLOWS.md)** - Detailed workflow routines
+- **[EXAMPLE_TASK_USAGE.md](EXAMPLE_TASK_USAGE.md)** - Practical examples
+- **[CALENDAR_VIEW.md](CALENDAR_VIEW.md)** - Calendar view and events dashboard
 
 This comprehensive guide provides everything needed to transform Obsidian into a powerful productivity system. Start with the core plugins and gradually add community plugins as you become comfortable with the system.
 ```

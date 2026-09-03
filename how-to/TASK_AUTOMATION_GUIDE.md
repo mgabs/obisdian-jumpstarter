@@ -56,7 +56,7 @@ Use consistent tags for filtering:
 
 ```dataview
 TASK
-WHERE !completed
+WHERE !completed AND  !contains(file.folder, "09-Templates")
 SORT due ASC
 ```
 
@@ -210,100 +210,43 @@ tR += `## Low Priority Tasks\n${lowPriorityQuery}\n\n`;
 
 ## Daily Template Automation
 
-### Enhanced Daily Note Template
+> **Note:** The daily note template has been simplified. The extensive automated task dashboards are no longer part of the default daily note. The Dataview queries for tasks described in this guide can still be used manually wherever you need them.
+
+### Current Daily Note Template
 
 ````markdown
 # {{date:YYYY-MM-DD}} - {{date:dddd}}
 
-## Weather
-
-- Temperature:
-- Conditions:
-- Mood:
-
-## Task Dashboard
-
-### Yesterday's Carryover
-
+### 📥 Inbox  Pending Items
 ```dataview
-TASK
-FROM "01-Daily/{{date:YYYY-MM-DD, -1d}}"
-WHERE !completed
-SORT priority DESC
-```
-````
-
-### Today's Tasks
-
-```dataview
-TASK
-WHERE !completed AND due = date("{{date:YYYY-MM-DD}}")
+TABLE WITHOUT ID
+  file.link as "Item",
+  project as "Project",
+  priority as "Priority"
+FROM "00-Inbox"
+WHERE contains(status, "New") OR contains(status, "Active")
 SORT priority DESC
 ```
 
-### Overdue Tasks
-
-```dataview
-TASK
-WHERE !completed AND due < date("{{date:YYYY-MM-DD}}")
-SORT due ASC
-```
-
-### This Week's Tasks
-
-```dataview
-TASK
-WHERE !completed AND due >= date("{{date:YYYY-MM-DD}}") AND due <= date("{{date:YYYY-MM-DD, +7d}}")
-SORT due ASC
-```
-
-## Today's Priorities
-
-- [ ]
-- [ ]
-- [ ]
-
-## Schedule
-
-- **Morning**:
-- **Afternoon**:
-- **Evening**:
-
-## Meetings
-
-- [ ]
-- [ ]
-
-## Quick Tasks
-
-- [ ]
-- [ ]
-- [ ]
-
-## Notes
+## 🎯 Today's Priorities
 
 -
 
-## Ideas & Thoughts
+## Journal 
 
--
+*  [ ]📅  title - People
 
-## End of Day Reflection
 
-- **What went well?**
-- **What could be improved?**
-- **Tomorrow's focus:**
+## 📝 Notes & Reflection
 
-## Links
+- What went well today?
+- What could be improved?
+- Tomorrow's focus:
 
-- Related to: [[Project Name]]
-- People: [[Person Name]]
-- Meetings: [[Meeting Name]]
 
 ## Tags
 
 #daily #{{date:YYYY}} #{{date:MM}} #{{date:dddd}}
-
 ````
 
 ## Advanced Task Management
@@ -329,7 +272,7 @@ TABLE
   length(filter(file.tasks, (t) => !t.completed)) as "Pending",
   length(filter(file.tasks, (t) => t.completed)) as "Completed",
   round(length(filter(file.tasks, (t) => t.completed)) / length(file.tasks) * 100) + "%" as "Progress"
-FROM "03-Projects"
+FROM "02-Projects"
 WHERE file.tasks
 SORT "Progress" DESC
 ```

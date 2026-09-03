@@ -73,10 +73,10 @@ Quick Add is your rapid capture system for getting thoughts, tasks, events, and 
 1. **Review inbox** during daily planning
 2. **Categorize content** using quick actions
 3. **Move to appropriate folders**:
-   - Projects → `04-Projects/`
-   - Knowledge → `07-Knowledge/`
-   - People → `05-People/`
-   - Meetings → `06-Meetings/`
+   - Projects → `02-Projects/`
+   - Knowledge → `04-Knowledge/`
+   - People → `05-Systems/People/`
+   - Meetings → `02-Projects/Meetings/`
 
 ### Step 3: Organize
 
@@ -88,7 +88,7 @@ Quick Add is your rapid capture system for getting thoughts, tasks, events, and 
 ### Step 4: Review (Weekly)
 
 1. **Review processed items** for completeness
-2. **Archive completed items** to `12-Archive/`
+2. **Archive completed items** to `20-Archive/`
 3. **Update project status** based on new information
 4. **Clean up inbox** for next week
 
@@ -137,7 +137,7 @@ Set up additional hotkeys for specific templates:
 
 ### Template Customization
 
-1. **Edit templates** in `templates/` folder
+1. **Edit templates** in `09-Templates/` folder
 2. **Add custom fields** as needed
 3. **Update quick actions** for your workflow
 4. **Test templates** before using
@@ -173,7 +173,7 @@ SORT "Count" DESC
 
 ### Templates Not Working
 
-- **Check file location** - Ensure templates are in `templates/` folder
+- **Check file location** - Ensure templates are in `09-Templates/` folder
 - **Verify syntax** - Check template variable syntax
 - **Restart plugin** - Disable and re-enable Quick Add
 

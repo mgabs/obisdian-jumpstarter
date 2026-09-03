@@ -6,14 +6,14 @@ This folder contains all the setup instructions and guides for transforming Obsi
 
 ### 🚀 Quick Start
 
-1. **[OBSIDIAN_GUIDE.md](./OBSIDIAN_GUIDE.md)** - Start here for complete beginner setup
-2. **[VAULT_STRUCTURE.md](./VAULT_STRUCTURE.md)** - Folder organization and naming conventions
-3. **[PLUGIN_SETUP.md](./PLUGIN_SETUP.md)** - Detailed plugin installation and configuration
-4. **[TASK_AUTOMATION_GUIDE.md](./TASK_AUTOMATION_GUIDE.md)** - Advanced task management automation
-5. **[WORKFLOWS.md](./WORKFLOWS.md)** - Daily, weekly, and specialized workflows
-6. **[EXAMPLE_TASK_USAGE.md](./EXAMPLE_TASK_USAGE.md)** - Practical examples and usage patterns
-7. **[CALENDAR_VIEW.md](./CALENDAR_VIEW.md)** - Calendar view and events dashboard setup
-8. **[CANVAS_FEATURES.md](./CANVAS_FEATURES.md)** - Visual workspace and canvas features
+1. **[OBSIDIAN_GUIDE.md](OBSIDIAN_GUIDE.md)** - Start here for complete beginner setup
+2. **[VAULT_STRUCTURE.md](VAULT_STRUCTURE.md)** - Folder organization and naming conventions
+3. **[PLUGIN_SETUP.md](PLUGIN_SETUP.md)** - Detailed plugin installation and configuration
+4. **[TASK_AUTOMATION_GUIDE.md](TASK_AUTOMATION_GUIDE.md)** - Advanced task management automation
+5. **[WORKFLOWS.md](WORKFLOWS.md)** - Daily, weekly, and specialized workflows
+6. **[EXAMPLE_TASK_USAGE.md](EXAMPLE_TASK_USAGE.md)** - Practical examples and usage patterns
+7. **[CALENDAR_VIEW.md](CALENDAR_VIEW.md)** - Calendar view and events dashboard setup
+8. **[CANVAS_FEATURES.md](CANVAS_FEATURES.md)** - Visual workspace and canvas features
 
 ## 🎯 Setup Order
 
@@ -160,4 +160,4 @@ You'll know the system is working when:
 
 ---
 
-**Ready to start?** Begin with [OBSIDIAN_GUIDE.md](./OBSIDIAN_GUIDE.md) for complete setup instructions.
+**Ready to start?** Begin with [OBSIDIAN_GUIDE.md](OBSIDIAN_GUIDE.md) for complete setup instructions.

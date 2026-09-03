@@ -3,98 +3,22 @@
 ## Complete Folder Hierarchy
 
 ```
-📁 00-Inbox/                    # Quick capture area
-   ├── 📄 Quick Notes/          # Temporary notes
-   ├── 📄 Ideas/                # Random ideas
-   └── 📄 To Process/           # Items needing organization
-
-📁 01-Daily/                    # Daily notes
-   ├── 📄 2024-01-15.md
-   ├── 📄 2024-01-16.md
-   └── 📄 2024-01-17.md
-
-📁 02-Journals/                 # Personal journals
-   ├── 📁 2024/
-   │   ├── 📄 2024-01-Week1.md
-   │   ├── 📄 2024-01-Week2.md
-   │   └── 📄 2024-01-Week3.md
-   └── 📁 2023/
-
-📁 03-Projects/                 # Active projects
-   ├── 📁 Active/
-   │   ├── 📄 Website Redesign - Active.md
-   │   └── 📄 Mobile App - Active.md
-   ├── 📁 On Hold/
-   │   └── 📄 Side Project - On Hold.md
-   └── 📁 Completed/
-   │   └── 📄 Old Project - Completed.md
-
-📁 04-People/                   # People profiles
-   ├── 📁 Work/
-   │   ├── 📄 John Smith.md
-   │   └── 📄 Sarah Johnson.md
-   └── 📁 Network/
-   │   └── 📄 Industry Contacts.md
-
-📁 05-Meetings/                 # Meeting notes
-   ├── 📁 2024/
-   │   ├── 📄 2024-01-15 - Team Standup.md
-   │   └── 📄 2024-01-16 - Client Call.md
-   └── 📁 Templates/
-   │   └── 📄 Meeting Template.md
-
-📁 06-Knowledge/                # Knowledge base
-   ├── 📁 Programming/
-   │   ├── 📄 JavaScript - Programming.md
-   │   └── 📄 Python - Programming.md
-   ├── 📁 Business/
-   │   └── 📄 Project Management - Business.md
-   ├── 📁 Personal Development/
-   │   └── 📄 Productivity - Personal Development.md
-   └── 📁 Reference/
-   │   └── 📄 Quick Reference - Reference.md
-
-📁 07-Study/                    # Study materials
-   ├── 📁 Courses/
-   │   ├── 📄 React Course - Courses.md
-   │   └── 📄 Data Science - Courses.md
-   ├── 📁 Books/
-   │   └── 📄 Atomic Habits - Books.md
-   └── 📁 Certifications/
-   │   └── 📄 AWS Certification - Certifications.md
-
-📁 08-Archive/                  # Completed items
-   ├── 📁 Old Projects/
-   ├── 📁 Completed Tasks/
-   └── 📁 Archived Notes/
-
-📁 09-Templates/                # Note templates
-   ├── 📄 Daily Note Template.md
-   ├── 📄 Journal Template.md
-   ├── 📄 Project Template.md
-   ├── 📄 Person Template.md
-   ├── 📄 Meeting Template.md
-   ├── 📄 Study Template.md
-   ├── 📄 Knowledge Template.md
-   └── 📄 Meeting Diagram Template.drawio
-
-📁 10-Attachments/              # Images, PDFs, etc.
-   ├── 📁 Images/
-   ├── 📁 PDFs/
-   ├── 📁 Audio/
-   ├── 📁 Videos/
-   └── 📄 2021-01-01-Avengers-Strategy-Meeting.drawio
-
-📁 11-Databases/                # Structured data
-   ├── 📄 Tasks Database.md
-   ├── 📄 Projects Database.md
-   └── 📄 People Database.md
-
-📁 12-Canvas/                   # Visual workspaces and canvases
-   ├── 📄 README.md
-   ├── 🎨 Avengers Mission Canvas.canvas
-   ├── 🎨 Spider-Man Training Canvas.canvas
-   └── 🎨 Avengers Team Dynamics Canvas.canvas
+📁 00-Inbox/                    # Temporary holding area for rapid capture
+📁 01-Daily/                    # Daily planner and timeline logs
+📁 02-Projects/                 # Active projects and finite endeavors
+📁 03-Canvas/                   # Visual planning and architecture workspaces (Excalidraw, Canvas)
+📁 04-Knowledge/                # Permanent evergreen knowledge base, references, and bookmarks
+   └── 📁 attachments/          # Images, audio, and media attachments
+📁 05-Systems/                  # Vault tools, calendar dashboards, global task trackers
+   ├── 📁 Tasks/                # Tasks databases and dashboards
+   ├── 📁 Calendar/             # Event notes and scheduling
+   ├── 📁 Tags/
+   ├── 📁 People/
+   └── 📁 Attachments/          # System-specific diagrams and assets
+📁 09-Templates/                # Reusable note templates for consistent capture
+   └── 📁 Examples/             # Sample notes demonstrating system usage
+📁 20-Archive/                  # Completed projects and historical logs
+   ├── 📁 logs/
 ```
 
 ## Naming Conventions
@@ -252,7 +176,7 @@
   - Include date in filename
   - Link to related content
 
-### 02-Journals/
+### 01-Daily/
 
 - **Purpose**: Personal reflection and journals
 - **Rules**:
@@ -261,7 +185,7 @@
   - Include emotional context
   - Regular review
 
-### 03-Projects/
+### 02-Projects/
 
 - **Purpose**: Project management and tracking
 - **Rules**:
@@ -270,7 +194,7 @@
   - Link to related tasks and people
   - Regular progress updates
 
-### 04-People/
+### 05-Systems/People/
 
 - **Purpose**: Relationship and contact management
 - **Rules**:
@@ -279,7 +203,7 @@
   - Track interaction history
   - Link to related meetings/projects
 
-### 05-Meetings/
+### 02-Projects/Meetings/
 
 - **Purpose**: Meeting notes and follow-ups
 - **Rules**:
@@ -288,7 +212,7 @@
   - Extract action items
   - Link to related people/projects
 
-### 06-Knowledge/
+### 04-Knowledge/
 
 - **Purpose**: Knowledge base and reference
 - **Rules**:
@@ -297,7 +221,7 @@
   - Include cross-references
   - Regular updates
 
-### 07-Study/
+### 04-Knowledge/
 
 - **Purpose**: Learning and education
 - **Rules**:
@@ -306,7 +230,7 @@
   - Include practice materials
   - Link to related knowledge
 
-### 08-Archive/
+### 20-Archive/
 
 - **Purpose**: Completed and old content
 - **Rules**:
@@ -324,7 +248,7 @@
   - Include instructions
   - Test regularly
 
-### 10-Attachments/
+### 04-Knowledge/attachments/
 
 - **Purpose**: Media and file storage
 - **Rules**:
@@ -333,7 +257,7 @@
   - Link to related notes
   - Regular cleanup
 
-### 11-Databases/
+### 05-Systems/Tasks/
 
 - **Purpose**: Structured data and queries
 - **Rules**:
@@ -342,7 +266,7 @@
   - Document query purposes
   - Regular testing
 
-### 12-Canvas/
+### 03-Canvas/
 
 - **Purpose**: Visual workspaces and canvases
 - **Rules**:

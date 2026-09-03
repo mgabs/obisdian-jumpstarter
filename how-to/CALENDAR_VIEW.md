@@ -29,135 +29,43 @@
 
 ## 📊 Events Dashboard Integration
 
-### Enhanced Daily Note Template with Events
+> **Note:** The daily note template has been simplified. The extensive automated events and task dashboards are no longer part of the default daily note. The Dataview queries for events described in this guide can still be used manually wherever you need them.
+
+### Current Daily Note Template
 
 ````markdown
 # {{date:YYYY-MM-DD}} - {{date:dddd}}
 
-## Weather
-
-- Temperature:
-- Conditions:
-- Mood:
-
-## Task Dashboard
-
-### Yesterday's Carryover
-
+### 📥 Inbox  Pending Items
 ```dataview
-TASK
-FROM "01-Daily/{{date:YYYY-MM-DD, -1d}}"
-WHERE !completed
-SORT priority DESC
-```
-````
-
-### Today's Tasks
-
-```dataview
-TASK
-WHERE !completed AND due = date("{{date:YYYY-MM-DD}}")
+TABLE WITHOUT ID
+  file.link as "Item",
+  project as "Project",
+  priority as "Priority"
+FROM "00-Inbox"
+WHERE contains(status, "New") OR contains(status, "Active")
 SORT priority DESC
 ```
 
-### Overdue Tasks
-
-```dataview
-TASK
-WHERE !completed AND due < date("{{date:YYYY-MM-DD}}")
-SORT due ASC
-```
-
-### This Week's Tasks
-
-```dataview
-TASK
-WHERE !completed AND due >= date("{{date:YYYY-MM-DD}}") AND due <= date("{{date:YYYY-MM-DD, +7d}}")
-SORT due ASC
-```
-
-## 📅 Events Dashboard
-
-### Today's Events
-
-```dataview
-TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD}}")
-SORT text ASC
-```
-
-### This Week's Events
-
-```dataview
-TASK
-WHERE contains(text, "📅") AND due >= date("{{date:YYYY-MM-DD}}") AND due <= date("{{date:YYYY-MM-DD, +7d}}")
-SORT due ASC
-```
-
-### Next Week's Events
-
-```dataview
-TASK
-WHERE contains(text, "📅") AND due >= date("{{date:YYYY-MM-DD, +7d}}") AND due <= date("{{date:YYYY-MM-DD, +14d}}")
-SORT due ASC
-```
-
-### Upcoming Events (Next 30 Days)
-
-```dataview
-TASK
-WHERE contains(text, "📅") AND due > date("{{date:YYYY-MM-DD}}") AND due <= date("{{date:YYYY-MM-DD, +30d}}")
-SORT due ASC
-LIMIT 10
-```
-
-## Today's Priorities
-
-- [ ]
-- [ ]
-- [ ]
-
-## Schedule
-
-- **Morning**:
-- **Afternoon**:
-- **Evening**:
-
-## Meetings
-
-- [ ]
-- [ ]
-
-## Quick Tasks
-
-- [ ]
-- [ ]
-- [ ]
-
-## Notes
+## 🎯 Today's Priorities
 
 -
 
-## Ideas & Thoughts
+## Journal 
 
--
+*  [ ]📅  title - People
 
-## End of Day Reflection
 
-- **What went well?**
-- **What could be improved?**
-- **Tomorrow's focus:**
+## 📝 Notes & Reflection
 
-## Links
+- What went well today?
+- What could be improved?
+- Tomorrow's focus:
 
-- Related to: [[Project Name]]
-- People: [[Person Name]]
-- Meetings: [[Meeting Name]]
 
 ## Tags
 
 #daily #{{date:YYYY}} #{{date:MM}} #{{date:dddd}}
-
 ````
 
 ## 🗓️ Weekly Calendar View
@@ -169,7 +77,7 @@ LIMIT 10
 ## Weekly Events Overview
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due >= date("{{date:YYYY-MM-DD}}") AND due <= date("{{date:YYYY-MM-DD, +6d}}")
+WHERE contains(text, "📅") AND due >= date("{{date:YYYY-MM-DD}}") AND due <= date("{{date:YYYY-MM-DD, +6d}}") AND !contains(file.folder, "04-Knowledge") AND file.name != "0.README"
 SORT due ASC
 ````
 
@@ -179,7 +87,7 @@ SORT due ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -187,7 +95,7 @@ SORT text ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +1d}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +1d}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -195,7 +103,7 @@ SORT text ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +2d}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +2d}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -203,7 +111,7 @@ SORT text ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +3d}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +3d}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -211,7 +119,7 @@ SORT text ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +4d}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +4d}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -219,7 +127,7 @@ SORT text ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +5d}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +5d}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -227,7 +135,7 @@ SORT text ASC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +6d}}")
+WHERE contains(text, "📅") AND due = date("{{date:YYYY-MM-DD, +6d}}") AND file.name != "0.README"
 SORT text ASC
 ```
 
@@ -306,7 +214,7 @@ TABLE
   file.name as "Date",
   length(filter(file.tasks, (t) => contains(t.text, "📅"))) as "Events"
 FROM "01-Daily"
-WHERE file.tasks
+WHERE file.tasks AND file.name != "0.README"
 SORT file.name DESC
 LIMIT 30
 ```
@@ -327,7 +235,7 @@ SORT "Count" DESC
 
 ```dataview
 TASK
-WHERE contains(text, "📅") AND due >= date("{{date:YYYY-MM-01}}") AND due <= date("{{date:YYYY-MM-31}}")
+WHERE contains(text, "📅") AND due >= date("{{date:YYYY-MM-01}}") AND due <= date("{{date:YYYY-MM-31}}") AND !contains(file.folder, "04-Knowledge") AND file.name != "0.README"
 SORT due ASC
 ```
 

@@ -6,17 +6,15 @@
 
 - `00-Inbox/` - Quick capture area
 - `01-Daily/` - Daily notes
-- `02-Journals/` - Personal journals
-- `03-Projects/` - Active projects
-- `04-People/` - People profiles (removed Personal subfolder as requested)
-- `05-Meetings/` - Meeting notes
-- `06-Knowledge/` - Knowledge base
-- `07-Study/` - Study materials
-- `08-Archive/` - Completed items
+- `02-Projects/` - Active projects
+- `05-Systems/People/` - People profiles
+- `05-Systems/Calendar/` - Meeting notes
+- `04-Knowledge/` - Knowledge base
+- `20-Archive/` - Completed items
 - `09-Templates/` - Note templates
-- `10-Attachments/` - Images, PDFs, etc.
-- `11-Databases/` - Structured data
-- `12-Canvas/` - Visual workspaces and canvases
+- `04-Knowledge/attachments/` - Images, PDFs, etc.
+- `05-Systems/Tasks/` - Structured data
+- `03-Canvas/` - Visual workspaces and canvases
 
 ## 📚 Documentation Created
 

@@ -6,16 +6,13 @@
 
 - **File**: `01-Daily/2021-01-01.md`
 - **Features Demonstrated**:
-  - ✅ **Task Dashboard** with automated Dataview queries
-  - ✅ **Events Dashboard** with calendar integration
-  - ✅ **Weather tracking** and mood logging
   - ✅ **Priority setting** and time blocking
   - ✅ **Reflection prompts** and end-of-day review
   - ✅ **Cross-linking** to people, projects, and meetings
 
 ### **2. Meeting Notes with Action Items**
 
-- **File**: `05-Meetings/2021-01-01 - Avengers Strategy Meeting.md`
+- **File**: `02-Projects/Meetings/2021-01-01 - Avengers Strategy Meeting.md`
 - **Features Demonstrated**:
   - ✅ **Structured meeting format** with agenda and attendees
   - ✅ **Action item extraction** with assignments and due dates
@@ -25,7 +22,7 @@
 
 ### **3. People Profiles with Relationship Management**
 
-- **Files**: `04-People/Tony Stark.md`, `04-People/Bruce Banner.md`
+- **Files**: `05-Systems/People/Tony Stark.md`, `05-Systems/People/Bruce Banner.md`
 - **Features Demonstrated**:
   - ✅ **Comprehensive contact information** and professional details
   - ✅ **Interaction history** with meeting links and conversation notes
@@ -35,7 +32,7 @@
 
 ### **4. Project Management with Progress Tracking**
 
-- **File**: `03-Projects/Avengers Initiative - Active.md`
+- **File**: `02-Projects/Avengers Initiative - Active.md`
 - **Features Demonstrated**:
   - ✅ **Project overview** with goals, metrics, and timeline
   - ✅ **Team management** with roles and responsibilities
@@ -45,7 +42,7 @@
 
 ### **5. Knowledge Base with Structured Learning**
 
-- **File**: `06-Knowledge/Superhero Psychology - Knowledge.md`
+- **File**: `04-Knowledge/Superhero Psychology - Knowledge.md`
 - **Features Demonstrated**:
   - ✅ **Structured knowledge articles** with clear sections
   - ✅ **Key concepts** with definitions and applications
@@ -55,7 +52,7 @@
 
 ### **6. Study Materials with Progress Tracking**
 
-- **File**: `07-Study/Advanced Web-Slinging Techniques - Study.md`
+- **File**: `04-Knowledge/Advanced Web-Slinging Techniques - Study.md`
 - **Features Demonstrated**:
   - ✅ **Learning objectives** and progress tracking
   - ✅ **Key concepts** with examples and applications
@@ -65,7 +62,7 @@
 
 ### **7. Journal Entries with Personal Growth**
 
-- **File**: `02-Journals/2021-01-Week1.md`
+- **File**: `01-Daily/2021-01-Week1.md`
 - **Features Demonstrated**:
   - ✅ **Mood and energy tracking** with numerical scales
   - ✅ **Gratitude practice** and reflection prompts
@@ -75,7 +72,7 @@
 
 ### **8. Visual Canvas Workspaces**
 
-- **Files**: `12-Canvas/Avengers Mission Canvas.md`, `12-Canvas/Spider-Man Training Canvas.md`, `12-Canvas/Avengers Team Dynamics Canvas.md`
+- **Files**: `03-Canvas/Avengers Mission Canvas.md`, `03-Canvas/Spider-Man Training Canvas.md`, `03-Canvas/Avengers Team Dynamics Canvas.md`
 - **Features Demonstrated**:
   - ✅ **Infinite canvas space** for visual thinking and planning
   - ✅ **Multiple content types** (text, notes, images, files, links)
@@ -85,24 +82,6 @@
   - ✅ **Team collaboration** with shared visual workspaces
 
 ## 🚀 **Additional Features We Can Expand On**
-
-### **8. Calendar Integration Features**
-
-```markdown
-## 📅 Events Dashboard
-
-### Today's Events
-
-- Avengers Strategy Meeting 📅 2021-01-01 10:00 #meeting
-- Tech Review with Tony Stark 📅 2021-01-01 14:00 #meeting
-- Evening Patrol 📅 2021-01-01 19:00 #work
-
-### This Week's Events
-
-- Team Training Session 📅 2021-01-03 09:00 #training
-- SHIELD Briefing 📅 2021-01-05 15:00 #meeting
-- Public Appearance 📅 2021-01-07 18:00 #public
-```
 
 ### **9. Task Management with Advanced Features**
 
@@ -133,11 +112,6 @@ SORT due ASC
 TASK
 WHERE !completed AND contains(text, "[[Avengers Initiative - Active]]")
 SORT due ASC
-
-## This Week's Events
-TASK
-WHERE contains(text, "📅") AND due >= date(today) AND due <= date(today) + dur(7 days)
-SORT due ASC
 ```
 
 ### **11. Cross-Platform Mobile Features**
@@ -149,30 +123,7 @@ SORT due ASC
 
 ### **12. Automation and Scripts**
 
-````javascript
-// Templater script for daily note creation
-<%*
-const today = tp.date.now("YYYY-MM-DD");
-const yesterday = tp.date.now("YYYY-MM-DD", -1);
-%>
-# <%= today %> - Daily Note
-
-## Yesterday's Carryover
-```dataview
-TASK
-FROM "01-Daily/<%= yesterday %>"
-WHERE !completed
-````
-
-## Today's Events
-
-```dataview
-TASK
-WHERE contains(text, "📅") AND due = date("<%= today %>")
-SORT text ASC
-```
-
-````
+Templater scripts can be used to automate the creation of notes with dynamic content. For example, a script could prompt for a meeting title and automatically create a new meeting note with the correct name and template.
 
 ### **13. Knowledge Graph Connections**
 - **Spider-Man** connects to **Web-Slinging Techniques**
@@ -203,7 +154,6 @@ SORT file.name DESC
 
 ### **Task Management**
 
-- ✅ **Automated task collection** from all notes
 - ✅ **Priority and due date** management
 - ✅ **Project-based task** organization
 - ✅ **Cross-note task** visibility
@@ -211,9 +161,7 @@ SORT file.name DESC
 ### **Calendar Integration**
 
 - ✅ **Event management** with 📅 symbol
-- ✅ **Date-based filtering** and queries
-- ✅ **Weekly and monthly** views
-- ✅ **Mobile calendar** support
+- ✅ **Visual calendar view** for navigating daily notes
 
 ### **Knowledge Management**
 

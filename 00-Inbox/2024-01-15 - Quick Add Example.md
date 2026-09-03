@@ -31,10 +31,10 @@ The idea is to create a more intuitive folder structure that better reflects how
 
 ### Move to:
 
-- **Projects**: Move to `04-Projects/`
-- **Knowledge**: Move to `07-Knowledge/`
-- **People**: Move to `05-People/`
-- **Meetings**: Move to `06-Meetings/`
+- **Projects**: Move to `02-Projects/`
+- **Knowledge**: Move to `04-Knowledge/`
+- **People**: Move to `05-Systems/People/`
+- **Meetings**: Move to `05-Systems/Calendar/`
 
 ### Create:
 

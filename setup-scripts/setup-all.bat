@@ -46,7 +46,7 @@ REM Check if main folders exist
 set "missing_folders="
 if not exist "00-Inbox" set "missing_folders=%missing_folders% 00-Inbox"
 if not exist "01-Daily" set "missing_folders=%missing_folders% 01-Daily"
-if not exist "templates" set "missing_folders=%missing_folders% templates"
+if not exist "09-Templates" set "missing_folders=%missing_folders% templates"
 if not exist "how-to" set "missing_folders=%missing_folders% how-to"
 if not exist "setup-scripts" set "missing_folders=%missing_folders% setup-scripts"
 
@@ -61,7 +61,7 @@ if "%missing_folders%"=="" (
 REM Check if configuration files exist
 set "missing_files="
 if not exist "setup-scripts\obsidian-config.json" set "missing_files=%missing_files% setup-scripts\obsidian-config.json"
-if not exist "templates\Daily Note Template.md" set "missing_files=%missing_files% templates\Daily Note Template.md"
+if not exist "09-Templates\daily_note_template.md" set "missing_files=%missing_files% 09-Templates\daily_note_template.md"
 if not exist "how-to\PLUGIN_SETUP.md" set "missing_files=%missing_files% how-to\PLUGIN_SETUP.md"
 
 if "%missing_files%"=="" (
@@ -89,7 +89,7 @@ echo 1. Open Obsidian
 echo 2. Create a new vault in this directory
 echo 3. Go to Settings → Community plugins
 echo 4. Toggle 'Community plugins' ON
-echo 5. Install the 11 community plugins listed in setup-scripts\obsidian-config.json
+echo 5. Install the 17 community plugins listed in setup-scripts\obsidian-config.json
 echo 6. Configure each plugin using the provided settings
 echo.
 echo 📚 Documentation:

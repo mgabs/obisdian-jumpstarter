@@ -24,38 +24,10 @@ Object.entries(config.folders).forEach(([name, folderPath]) => {
   }
 });
 
-// Create README files for each folder
-const folderReadmes = {
-  "00-Inbox/": "Quick capture point for new items",
-  "01-Daily/": "Daily notes and planning",
-  "02-Weekly/": "Weekly planning and review",
-  "03-Monthly/": "Monthly planning and review",
-  "04-Yearly/": "Yearly planning and review",
-  "04-Projects/": "Active project management",
-  "05-People/": "People and contact management",
-  "06-Meetings/": "Meeting notes and records",
-  "07-Knowledge/": "Knowledge base and reference",
-  "08-Study/": "Study materials and notes",
-  "10-Attachments/": "Images, files, and media",
-  "templates/": "Note templates and automation",
-  "12-Archive/": "Archived and completed items",
-};
-
-Object.entries(folderReadmes).forEach(([folder, description]) => {
-  const readmePath = path.join(folder, "README.md");
-  if (!fs.existsSync(readmePath)) {
-    fs.writeFileSync(
-      readmePath,
-      `# ${folder.replace("/", "")}\n\n${description}\n`
-    );
-    console.log(`  ✅ Created README: ${readmePath}`);
-  }
-});
-
 console.log("\n🔌 Plugin Configuration Summary:");
-console.log(`  Core Plugins: 6`);
-console.log(`  Community Plugins: 11`);
-console.log(`  Total Plugins: 17`);
+console.log(`  Core Plugins: 15`);
+console.log(`  Community Plugins: 17`);
+console.log(`  Total Plugins: 32`);
 
 console.log("\n📋 Next Steps:");
 console.log("1. Open Obsidian and create a new vault in this directory");

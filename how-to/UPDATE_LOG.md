@@ -1,5 +1,12 @@
 # Documentation Update Log
 
+## 2026-09-03 — Synced with live vault
+
+- Folder layout now mirrors the live vault: `00-Inbox`, `01-Daily`, `02-Projects`, `03-Canvas`, `04-Knowledge`, `05-Systems/{Tasks,Calendar,People,Obsidian,Tags,Attachments}`, `09-Templates`, `20-Archive`.
+- Dropped `02-Journals`, `04-Projects`, `05-People`, `06-Meetings`, `07-Knowledge`, `08-Study`, `09-Attachments`, `10-Databases`, `templates/`.
+- Templates replaced with the vault's snake_case set; `AGENTS.md` added as the LLM contract.
+- Plugin list updated (Kanban and Git out; Tag Wrangler, Draw.io, PlantUML, Mermaid Tools, Tasks Calendar Wrapper, Click Hint, Local REST API in).
+
 ## 📅 Latest Updates - Calendar & Events Integration
 
 ### ✅ **Calendar View & Events Dashboard Added**
@@ -7,7 +14,7 @@
 #### **New Documentation**
 
 - **`CALENDAR_VIEW.md`** - Complete calendar setup and events dashboard guide
-- **`Calendar Dashboard.md`** - Main calendar overview in `11-Databases/` folder
+- **`Calendar Dashboard.md`** - Main calendar overview in `05-Systems/Tasks/` folder
 - **`Weekly Calendar Template.md`** - Comprehensive weekly planning template
 - **`Event Template.md`** - Detailed event management template
 
@@ -163,7 +170,7 @@ obsidian-how-to/
 #### **Templates Folder**
 
 ```
-templates/
+09-Templates/
 ├── Daily Note Template.md (enhanced with events)
 ├── Journal Template.md
 ├── Project Template.md
@@ -178,7 +185,7 @@ templates/
 #### **Databases Folder**
 
 ```
-11-Databases/
+05-Systems/Tasks/
 └── Calendar Dashboard.md (new)
 ```
 

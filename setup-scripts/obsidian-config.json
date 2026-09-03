@@ -1,165 +1,62 @@
 {
-  "appearance": {
-    "accentColor": "blue",
-    "baseFontSize": 16,
-    "fontFamily": "Inter",
-    "interfaceFontFamily": "Inter",
-    "textFontFamily": "Inter",
-    "monospaceFontFamily": "JetBrains Mono"
-  },
   "corePlugins": {
-    "dailyNotes": {
-      "enabled": true,
-      "format": "YYYY-MM-DD",
-      "folder": "01-Daily/",
-      "template": "templates/Daily Note Template.md"
-    },
-    "graph": {
-      "enabled": true,
-      "showAttachments": true,
-      "showOrphans": true,
-      "showArrows": true,
-      "linkOpacity": 0.5,
-      "nodeSize": 1.0
-    },
-    "outgoingLinks": {
-      "enabled": true,
-      "showUnlinkedMentions": true,
-      "showFileLinks": true,
-      "showHeadingLinks": true
-    },
-    "backlinks": {
-      "enabled": true,
-      "showUnlinkedMentions": true,
-      "showFileLinks": true,
-      "showHeadingLinks": true
-    },
-    "tagPane": {
-      "enabled": true,
-      "showTagCounts": true,
-      "showNestedTags": true,
-      "sortByFrequency": true
-    }
+    "enabled": ["file-explorer", "switcher", "graph", "canvas", "outgoing-link", "tag-pane", "footnotes", "page-preview", "command-palette", "slash-command", "editor-status", "bookmarks", "slides", "file-recovery", "bases"],
+    "note": "daily-notes core plugin is OFF; Periodic Notes owns daily notes."
   },
+  "communityPluginIds": [
+    "dataview", "templater-obsidian", "obsidian-tasks-plugin", "tasks-calendar-wrapper", "calendar", "periodic-notes",
+    "quickadd", "omnisearch", "obsidian-outliner", "dataview-autocompletion", "tag-wrangler", "click-hint",
+    "obsidian-excalidraw-plugin", "drawio-obsidian", "obsidian-plantuml", "mermaid-tools", "obsidian-local-rest-api"
+  ],
   "communityPlugins": {
-    "dataview": {
-      "enabled": true,
-      "enableJavaScript": true,
-      "enableInlineQueries": true,
-      "enableInlineJavaScript": true
-    },
-    "templater": {
-      "enabled": true,
-      "enableSystemCommands": true,
-      "enableUserSystemCommands": true,
-      "enableJavaScript": true,
-      "templateFolder": "templates/"
-    },
-    "tasks": {
-      "enabled": true,
-      "enableTaskCompletion": true,
-      "enableTaskCreation": true,
-      "enableTaskEditing": true,
-      "taskFormat": "- [ ]"
-    },
-    "calendar": {
-      "enabled": true,
-      "calendarRoot": "01-Daily/",
-      "dateFormat": "YYYY-MM-DD",
-      "showWeekNumbers": true,
-      "showActivityIndicators": true
-    },
-    "periodicNotes": {
-      "enabled": true,
-      "weeklyNotes": "02-Weekly/",
-      "monthlyNotes": "03-Monthly/",
-      "yearlyNotes": "04-Yearly/",
-      "dateFormat": "YYYY-MM-DD"
-    },
+    "templater": { "templates_folder": "09-Templates" },
+    "periodicNotes": { "daily": { "folder": "01-Daily", "format": "YYYY-MM-DD dddd", "template": "09-Templates/daily_note_template.md" } },
+    "tasks": { "taskFormat": "dataview", "globalQuery": "path regex does not match /^_templates/\nLIMIT 100\nSHOW TAGS" },
+    "calendar": { "showWeeklyNote": false },
     "quickAdd": {
-      "enabled": true,
-      "defaultFolder": "00-Inbox/",
-      "enableTemplateSelection": true,
-      "showTemplatePreview": true,
-      "hotkey": "Ctrl+Shift+A"
+      "choices": [
+        { "name": "Quick Task", "template": "09-Templates/quick_task_template.md", "folder": "00-Inbox" },
+        { "name": "Event", "template": "09-Templates/event_template.md", "folder": "05-Systems/Calendar", "fileNameFormat": "{{DATE:YYYY-MM-DD}} - {{value}}" },
+        { "name": "Person", "template": "09-Templates/quick_person.md", "folder": "05-Systems/People" }
+      ]
     },
-    "kanban": {
-      "enabled": true,
-      "defaultFolder": "05-Kanban/",
-      "enableDragAndDrop": true,
-      "enableTaskCreation": true,
-      "enableTaskEditing": true
-    },
-    "excalidraw": {
-      "enabled": true,
-      "defaultFolder": "10-Attachments/",
-      "enableAutoSave": true,
-      "enableCollaborativeEditing": true,
-      "enableExcalidrawAutoSave": true
-    },
-    "dataviewAutocomplete": {
-      "enabled": true,
-      "enableFieldAutocomplete": true,
-      "enableFunctionAutocomplete": true,
-      "enableTableAutocomplete": true,
-      "enableJavaScriptAutocomplete": true
-    },
-    "git": {
-      "enabled": true,
-      "enableAutoSave": true,
-      "commitInterval": 5,
-      "enablePullOnStartup": true,
-      "enablePushOnStartup": true
-    },
-    "outliner": {
-      "enabled": true,
-      "enableDragAndDrop": true,
-      "enableKeyboardShortcuts": true,
-      "enableFolding": true,
-      "enableNumbering": true
-    },
-    "omnisearch": {
-      "enabled": true,
-      "enableFuzzySearch": true,
-      "enableInFileSearch": true,
-      "indexPDFs": true,
-      "indexImages": true,
-      "hotkey": "Ctrl+Shift+O"
-    }
-  },
-  "hotkeys": {
-    "commandPalette": "Ctrl+P",
-    "graphView": "Ctrl+G",
-    "outgoingLinks": "Ctrl+Shift+O",
-    "backlinks": "Ctrl+Shift+B",
-    "tagPane": "Ctrl+Shift+T",
-    "quickAdd": "Ctrl+Shift+A",
-    "omnisearch": "Ctrl+Shift+O"
+    "localRestApi": { "note": "Backs the obsidian MCP server; preferred write path for agents (see AGENTS.md)." }
   },
   "folders": {
     "inbox": "00-Inbox/",
     "daily": "01-Daily/",
-    "weekly": "02-Weekly/",
-    "monthly": "03-Monthly/",
-    "yearly": "04-Yearly/",
-    "projects": "04-Projects/",
-    "people": "05-People/",
-    "meetings": "06-Meetings/",
-    "knowledge": "07-Knowledge/",
-    "study": "08-Study/",
-    "attachments": "10-Attachments/",
-    "templates": "templates/",
-    "archive": "12-Archive/"
+    "projects": "02-Projects/",
+    "canvas": "03-Canvas/",
+    "knowledge": "04-Knowledge/",
+    "knowledgeAttachments": "04-Knowledge/attachments/",
+    "tasks": "05-Systems/Tasks/",
+    "calendar": "05-Systems/Calendar/",
+    "people": "05-Systems/People/",
+    "obsidianDocs": "05-Systems/Obsidian/",
+    "tags": "05-Systems/Tags/",
+    "systemAttachments": "05-Systems/Attachments/",
+    "templates": "09-Templates/",
+    "templateExamples": "09-Templates/Examples/",
+    "archive": "20-Archive/"
   },
   "templates": {
-    "dailyNote": "templates/Daily Note Template.md",
-    "quickAdd": "templates/Quick Add Template.md",
-    "quickTask": "templates/Quick Task Template.md",
-    "quickEvent": "templates/Quick Event Template.md",
-    "quickIdea": "templates/Quick Idea Template.md",
-    "project": "templates/Project Template.md",
-    "meeting": "templates/Meeting Template.md",
-    "person": "templates/Person Template.md",
-    "knowledge": "templates/Knowledge Template.md"
+    "dailyNote": "09-Templates/daily_note_template.md",
+    "meeting": "09-Templates/meeting_template.md",
+    "project": "09-Templates/project_template.md",
+    "person": "09-Templates/person_template.md",
+    "quickPerson": "09-Templates/quick_person.md",
+    "knowledge": "09-Templates/knowledge_template.md",
+    "event": "09-Templates/event_template.md",
+    "quickEvent": "09-Templates/quick_event_template.md",
+    "inboxItem": "09-Templates/inbox_item_template.md",
+    "quickTask": "09-Templates/quick_task_template.md",
+    "quickIdea": "09-Templates/quick_idea_template.md",
+    "quickAdd": "09-Templates/quick_add_template.md",
+    "scrumEpic": "09-Templates/scrum_epic_template.md",
+    "scrumFeature": "09-Templates/scrum_feature_template.md",
+    "study": "09-Templates/study_template.md",
+    "canvas": "09-Templates/canvas_template.md",
+    "weeklyCalendar": "09-Templates/weekly_calendar_template.md",
+    "journal": "09-Templates/journal_template.md"
   }
 }

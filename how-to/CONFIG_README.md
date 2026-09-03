@@ -63,24 +63,16 @@ node setup-obsidian.js
 - **Backlinks**: See what links to current note
 - **Tag Pane**: Visual tag management
 
-### Community Plugins (11)
+### Community Plugins (17)
 
-- **Dataview**: Query and display data
-- **Templater**: Advanced templating
-- **Tasks**: Task management
-- **Calendar**: Visual calendar
-- **Periodic Notes**: Weekly/monthly notes
-- **Quick Add**: Rapid capture
-- **Kanban**: Visual task boards
-- **Excalidraw**: Hand-drawn diagrams
-- **Dataview Autocomplete**: Query assistance
-- **Git**: Version control
-- **Outliner**: Enhanced navigation
-- **Omnisearch**: Advanced search
-
-### Native Features
-
-- **Mermaid**: Professional diagrams
+- **Dataview** + **Dataview Autocompletion**: queries and inline fields
+- **Templater**: templates in `09-Templates/`
+- **Tasks** + **Tasks Calendar Wrapper**: dataview task format, calendar view
+- **Calendar**, **Periodic Notes**: daily notes (`YYYY-MM-DD dddd`)
+- **QuickAdd**: capture → Inbox / Calendar / People
+- **Omnisearch**, **Outliner**, **Tag Wrangler**, **Click Hint**
+- **Excalidraw**, **Draw.io**, **PlantUML**, **Mermaid Tools**: diagrams
+- **Local REST API**: backs the `obsidian` MCP server (agent write path)
 
 ## 📋 Hotkeys
 
@@ -97,19 +89,14 @@ node setup-obsidian.js
 ## 📁 Folder Structure
 
 ```
-00-Inbox/          # Quick capture point
-01-Daily/          # Daily notes
-02-Weekly/         # Weekly planning
-03-Monthly/        # Monthly planning
-04-Yearly/         # Yearly planning
-04-Projects/       # Active projects
-05-People/         # People management
-06-Meetings/       # Meeting notes
-07-Knowledge/      # Knowledge base
-08-Study/          # Study materials
-10-Attachments/    # Media files
-templates/         # Note templates
-12-Archive/        # Archived items
+00-Inbox/              # Rapid capture (process within 48h)
+01-Daily/              # One note per day
+02-Projects/           # Active projects
+03-Canvas/             # Visual workspaces
+04-Knowledge/          # Evergreen reference (media in attachments/)
+05-Systems/            # Tasks, Calendar, People, Obsidian, Tags, Attachments
+09-Templates/          # Templates (+ Examples/)
+20-Archive/            # Completed / historical
 ```
 
 ## 🎯 Benefits

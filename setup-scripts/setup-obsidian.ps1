@@ -20,23 +20,6 @@ $config.folders.PSObject.Properties | ForEach-Object {
     }
 }
 
-# Create README files for each folder
-$folderReadmes = @{
-    "00-Inbox/" = "Quick capture point for new items"
-    "01-Daily/" = "Daily notes and planning"
-    "02-Weekly/" = "Weekly planning and review"
-    "03-Monthly/" = "Monthly planning and review"
-    "04-Yearly/" = "Yearly planning and review"
-    "04-Projects/" = "Active project management"
-    "05-People/" = "People and contact management"
-    "06-Meetings/" = "Meeting notes and records"
-    "07-Knowledge/" = "Knowledge base and reference"
-    "08-Study/" = "Study materials and notes"
-    "10-Attachments/" = "Images, files, and media"
-    "templates/" = "Note templates and automation"
-    "12-Archive/" = "Archived and completed items"
-}
-
 $folderReadmes.GetEnumerator() | ForEach-Object {
     $readmePath = Join-Path $_.Key "README.md"
     if (-not (Test-Path $readmePath)) {
@@ -48,9 +31,9 @@ $folderReadmes.GetEnumerator() | ForEach-Object {
 
 Write-Host ""
 Write-Host "🔌 Plugin Configuration Summary:" -ForegroundColor Cyan
-Write-Host "  Core Plugins: 6" -ForegroundColor White
-Write-Host "  Community Plugins: 11" -ForegroundColor White
-Write-Host "  Total Plugins: 17" -ForegroundColor White
+Write-Host "  Core Plugins: 15" -ForegroundColor White
+Write-Host "  Community Plugins: 17" -ForegroundColor White
+Write-Host "  Total Plugins: 32" -ForegroundColor White
 
 Write-Host ""
 Write-Host "📋 Next Steps:" -ForegroundColor Yellow
